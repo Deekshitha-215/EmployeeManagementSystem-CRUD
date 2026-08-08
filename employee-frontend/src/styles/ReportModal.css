@@ -1,0 +1,91 @@
+.modal-overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+}
+
+.report-modal{
+    width:420px;
+    background:#ffffff;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+    animation:popup .3s ease;
+}
+
+@keyframes popup{
+
+    from{
+        transform:scale(.8);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+.report-modal h2{
+    color:#1E3A8A;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.report-modal p{
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.report-modal select{
+    width:100%;
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    font-size:15px;
+    outline:none;
+}
+
+.report-buttons{
+    margin-top:25px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.download-btn{
+    background:#2563EB;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.download-btn:hover{
+    background:#1D4ED8;
+}
+
+.cancel-btn{
+    background:#EF4444;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.cancel-btn:hover{
+    background:#DC2626;
+}

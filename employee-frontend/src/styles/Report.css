@@ -1,0 +1,139 @@
+.dashboard{
+
+    padding:35px;
+
+    background:#F5F7FB;
+
+    min-height:100vh;
+
+}
+
+.reports-container{
+
+    margin-top:30px;
+
+}
+
+.report-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.report-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.report-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.report-card h3{
+
+    color:#1E3A8A;
+
+    margin-bottom:15px;
+
+}
+
+.report-card h1{
+
+    color:#2563EB;
+
+    font-size:40px;
+
+}
+.last-report{
+
+    margin-top:40px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.last-report h2{
+
+    color:#1E3A8A;
+
+    margin-bottom:15px;
+
+}
+
+.last-report p{
+
+    font-size:18px;
+
+    margin:10px 0;
+
+}
+/* ==========================
+   REPORT PAGE DARK MODE
+========================== */
+
+body.dark-mode .dashboard{
+
+    background:#121212 !important;
+
+}
+
+body.dark-mode .reports-container{
+
+    background:transparent;
+
+}
+
+body.dark-mode .report-card{
+
+    background:#1F2937 !important;
+    color:white;
+    box-shadow:0 8px 20px rgba(0,0,0,.4);
+
+}
+
+body.dark-mode .report-card h1,
+body.dark-mode .report-card h2,
+body.dark-mode .report-card h3,
+body.dark-mode .report-card p{
+
+    color:white;
+
+}
+
+body.dark-mode .last-report{
+
+    background:#1F2937 !important;
+    color:white;
+    box-shadow:0 8px 20px rgba(0,0,0,.4);
+
+}
+
+body.dark-mode .last-report h2,
+body.dark-mode .last-report p{
+
+    color:white;
+
+}

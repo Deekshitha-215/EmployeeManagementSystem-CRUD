@@ -1,0 +1,104 @@
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    padding:20px 40px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+.header h2{
+    margin:0;
+    color:#2563eb;
+}
+
+.header p{
+    margin:5px 0 0;
+    color:gray;
+}
+
+.admin{
+    background:#2563eb;
+    color:white;
+    padding:10px 20px;
+    border-radius:25px;
+    font-weight:bold;
+}
+.header-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.theme-btn{
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    transition:.3s;
+
+}
+
+.theme-btn:hover{
+
+    background:#1D4ED8;
+
+}
+/* =========================
+   DARK MODE HEADER
+========================= */
+
+body.dark-mode .header{
+
+    background:#1F2937;
+    box-shadow:0 5px 15px rgba(0,0,0,.4);
+
+}
+
+body.dark-mode .header h2{
+
+    color:white;
+
+}
+
+body.dark-mode .header p{
+
+    color:#D1D5DB;
+
+}
+
+body.dark-mode .theme-btn{
+
+    background:#3B82F6;
+
+}
+
+body.dark-mode .theme-btn:hover{
+
+    background:#2563EB;
+
+}
+
+body.dark-mode .admin{
+
+    background:#374151;
+    color:white;
+
+}

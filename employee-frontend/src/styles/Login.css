@@ -1,0 +1,150 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ================= LIGHT MODE ================= */
+
+.login-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+}
+
+.login-card{
+    width:430px;
+    padding:35px;
+    border-radius:20px;
+    background:white;
+    color:black;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.login-card h1{
+    color:#1e3c72;
+    font-size:28px;
+    line-height:1.3;
+    margin-bottom:8px;
+    text-align:center;
+    width:100%;
+}
+
+.login-card h3{
+    color:#555;
+    font-size:22px;
+    margin-bottom:20px;
+    text-align:center;
+    width:100%;
+}
+
+.login-card form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.login-card input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+    box-sizing:border-box;
+}
+
+.login-card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#2563EB;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.login-card button:hover{
+    background:#1D4ED8;
+}
+
+.show-password{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+.checkbox-label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    white-space:nowrap;
+}
+
+.forgot-password{
+    color:#2563EB;
+    cursor:pointer;
+}
+
+.signup-section{
+    margin-top:20px;
+}
+
+.signup-section p{
+    margin-bottom:10px;
+}
+
+.error{
+    color:red;
+    font-weight:bold;
+}
+
+/* ================= DARK MODE ================= */
+
+body.dark-mode .login-container{
+    background:#121212;
+}
+
+body.dark-mode .login-card{
+    background:#1E293B;
+    color:white;
+}
+
+body.dark-mode .login-card h1{
+    color:white;
+}
+
+body.dark-mode .login-card h3{
+    color:#CBD5E1;
+}
+
+body.dark-mode .login-card input{
+    background:#334155;
+    color:white;
+    border:1px solid #475569;
+}
+
+body.dark-mode .login-card input::placeholder{
+    color:#CBD5E1;
+}
+
+body.dark-mode .login-card button{
+    background:#2563EB;
+}
+
+body.dark-mode .login-card button:hover{
+    background:#1D4ED8;
+}
+
+body.dark-mode .show-password{
+    color:white;
+}
+
+body.dark-mode .forgot-password{
+    color:#60A5FA;
+}

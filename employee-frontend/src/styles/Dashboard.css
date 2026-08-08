@@ -1,0 +1,361 @@
+.dashboard{
+
+    padding:40px;
+    background:#F4F7FC;
+    min-height:100vh;
+
+}
+
+.welcome-section{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:40px;
+
+}
+
+.welcome-section h1{
+
+    color:#1E3A8A;
+    font-size:36px;
+    margin-bottom:10px;
+
+}
+
+.welcome-section p{
+
+    color:#6B7280;
+    font-size:18px;
+
+}
+
+.time-card{
+
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    text-align:center;
+    min-width:220px;
+
+}
+
+.time-card svg{
+
+    color:#2563EB;
+    margin-bottom:10px;
+
+}
+
+.time-card h3{
+
+    color:#1E3A8A;
+    font-size:24px;
+    margin:8px 0;
+
+}
+
+.time-card p{
+
+    color:#6B7280;
+
+}
+
+.cards{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+
+}
+
+.card{
+
+    background:white;
+    border-radius:18px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+    cursor:pointer;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(37,99,235,.15);
+
+}
+
+.card svg{
+
+    color:#2563EB;
+    margin-bottom:15px;
+
+}
+
+.card h3{
+
+    color:#374151;
+    margin-bottom:15px;
+
+}
+
+.card h2{
+
+    color:#1E3A8A;
+    font-size:34px;
+
+}
+
+.card button{
+
+    margin-top:20px;
+    background:#2563EB;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    margin-left:auto;
+    margin-right:auto;
+    transition:.3s;
+
+}
+
+.card button:hover{
+
+    background:#1D4ED8;
+
+}
+
+.quick-actions{
+
+    margin-top:50px;
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.quick-actions h2{
+
+    color:#1E3A8A;
+    margin-bottom:20px;
+
+}
+
+.quick-actions button{
+
+    background:#16A34A;
+    color:white;
+    border:none;
+    padding:14px 25px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+
+}
+
+.quick-actions button:hover{
+
+    background:#15803D;
+
+}
+
+@media(max-width:900px){
+
+    .dashboard{
+
+        margin-left:0;
+        padding:20px;
+
+    }
+
+    .welcome-section{
+
+        flex-direction:column;
+        gap:20px;
+        align-items:flex-start;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .time-card{
+
+        width:100%;
+
+    }
+
+}
+.department-section{
+
+    margin-top:40px;
+
+}
+
+.department-section h2{
+
+    color:#1E3A8A;
+    margin-bottom:20px;
+
+}
+
+.department-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+
+}
+
+.department-card{
+
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+.department-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.department-card h3{
+
+    color:#374151;
+    margin-bottom:10px;
+
+}
+
+.department-card h1{
+
+    color:#2563EB;
+    font-size:38px;
+
+}
+/* ================= DARK MODE ================= */
+
+body.dark-mode .dashboard{
+
+    background:#121212;
+
+}
+
+body.dark-mode .welcome-section h1{
+
+    color:#ffffff;
+
+}
+
+body.dark-mode .welcome-section p{
+
+    color:#d1d5db;
+
+}
+
+body.dark-mode .time-card{
+
+    background:#1f2937;
+    color:white;
+
+}
+
+body.dark-mode .time-card h3,
+body.dark-mode .time-card p{
+
+    color:white;
+
+}
+
+body.dark-mode .card{
+
+    background:#1f2937;
+    color:white;
+
+}
+
+body.dark-mode .card h2,
+body.dark-mode .card h3{
+
+    color:white;
+
+}
+
+body.dark-mode .quick-actions{
+
+    background:#1f2937;
+
+}
+
+body.dark-mode .quick-actions h2{
+
+    color:white;
+
+}
+
+body.dark-mode .department-card{
+
+    background:#1f2937;
+    color:white;
+
+}
+
+body.dark-mode .department-card h1,
+body.dark-mode .department-card h3{
+
+    color:white;
+
+}
+
+body.dark-mode .department-section h2{
+
+    color:white;
+
+}/
+body.dark-mode .time-card,
+body.dark-mode .card,
+body.dark-mode .quick-actions,
+body.dark-mode .department-card{
+    background:#242424 !important;
+    color:white !important;
+}
+
+body.dark-mode .dashboard{
+    background:#121212 !important;
+}
+
+body.dark-mode .welcome-section h1,
+body.dark-mode .welcome-section p,
+body.dark-mode .department-section h2,
+body.dark-mode .quick-actions h2{
+    color:white !important;
+}
+.dashboard-theme{
+
+    margin-top:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+}

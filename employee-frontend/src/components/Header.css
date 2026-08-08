@@ -1,0 +1,27 @@
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    margin-bottom:30px;
+}
+
+.header h2{
+    color:#2563eb;
+    margin:0;
+}
+
+.header p{
+    margin-top:5px;
+    color:gray;
+}
+
+.admin{
+    background:#2563eb;
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:bold;
+}
